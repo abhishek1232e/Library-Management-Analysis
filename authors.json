@@ -1,0 +1,9 @@
+[
+{"author_id": 1, "name": "Chetan Bhagat", "country": "India", "birth_year": 1974},
+{"author_id": 2, "name": "Amish Tripathi", "country": "India", "birth_year": 1974},
+{"author_id": 3, "name": "Durjoy Dutta", "country": "India", "birth_year": 1987},
+{"author_id": 4, "name": "J.K. Rowling", "country": "UK", "birth_year": 1965},
+{"author_id": 5, "name": "George R.R. Martin", "country": "USA", "birth_year": 1948},
+{"author_id": 6, "name": "Paulo Coelho", "country": "Brazil", "birth_year": 1947},
+{"author_id": 7, "name": "Ravinder Singh", "country": "India", "birth_year": 1980}
+]

@@ -1,0 +1,12 @@
+[
+{"book_id": 101, "title": "The 3 Mistakes of My Life", "author_id": 1, "genre": "Fiction", "published_year": 2008, "price": 299, "stock": 15},
+{"book_id": 102, "title": "2 States", "author_id": 1, "genre": "Romance", "published_year": 2009, "price": 250, "stock": 12},
+{"book_id": 103, "title": "The Immortals of Meluha", "author_id": 2, "genre": "Mythology", "published_year": 2010, "price": 399, "stock": 20},
+{"book_id": 104, "title": "The Secret of the Nagas", "author_id": 2, "genre": "Mythology", "published_year": 2011, "price": 399, "stock": 18},
+{"book_id": 105, "title": "Harry Potter and the Philosopher's Stone", "author_id": 4, "genre": "Fantasy", "published_year": 1997, "price": 599, "stock": 25},
+{"book_id": 106, "title": "Harry Potter and the Chamber of Secrets", "author_id": 4, "genre": "Fantasy", "published_year": 1998, "price": 599, "stock": 22},
+{"book_id": 107, "title": "A Game of Thrones", "author_id": 5, "genre": "Fantasy", "published_year": 1996, "price": 699, "stock": 10},
+{"book_id": 108, "title": "The Alchemist", "author_id": 6, "genre": "Philosophical", "published_year": 1988, "price": 299, "stock": 30},
+{"book_id": 109, "title": "Can Love Happen Twice?", "author_id": 3, "genre": "Romance", "published_year": 2011, "price": 199, "stock": 8},
+{"book_id": 110, "title": "I Too Had a Love Story", "author_id": 7, "genre": "Romance", "published_year": 2008, "price": 199, "stock": 6}
+]

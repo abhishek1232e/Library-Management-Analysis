@@ -1,0 +1,17 @@
+[
+{"borrow_id": 1001, "book_id": 101, "member_id": 501, "borrow_date": "2024-02-01", "return_date": "2024-02-10", "status": "Returned"},
+{"borrow_id": 1002, "book_id": 103, "member_id": 502, "borrow_date": "2024-02-03", "return_date": "2024-02-12", "status": "Returned"},
+{"borrow_id": 1003, "book_id": 105, "member_id": 503, "borrow_date": "2024-02-05", "return_date": "2024-02-15", "status": "Returned"},
+{"borrow_id": 1004, "book_id": 102, "member_id": 501, "borrow_date": "2024-02-07", "return_date": null, "status": "Borrowed"},
+{"borrow_id": 1005, "book_id": 108, "member_id": 504, "borrow_date": "2024-02-10", "return_date": "2024-02-18", "status": "Returned"},
+{"borrow_id": 1006, "book_id": 107, "member_id": 505, "borrow_date": "2024-02-12", "return_date": null, "status": "Borrowed"},
+{"borrow_id": 1007, "book_id": 104, "member_id": 502, "borrow_date": "2024-02-15", "return_date": "2024-02-22", "status": "Returned"},
+{"borrow_id": 1008, "book_id": 106, "member_id": 506, "borrow_date": "2024-02-18", "return_date": "2024-02-25", "status": "Returned"},
+{"borrow_id": 1009, "book_id": 109, "member_id": 503, "borrow_date": "2024-02-20", "return_date": null, "status": "Borrowed"},
+{"borrow_id": 1010, "book_id": 101, "member_id": 507, "borrow_date": "2024-02-22", "return_date": "2024-02-28", "status": "Returned"},
+{"borrow_id": 1011, "book_id": 110, "member_id": 504, "borrow_date": "2024-02-25", "return_date": null, "status": "Borrowed"},
+{"borrow_id": 1012, "book_id": 103, "member_id": 508, "borrow_date": "2024-02-28", "return_date": "2024-03-05", "status": "Returned"},
+{"borrow_id": 1013, "book_id": 105, "member_id": 501, "borrow_date": "2024-03-01", "return_date": null, "status": "Borrowed"},
+{"borrow_id": 1014, "book_id": 108, "member_id": 505, "borrow_date": "2024-03-03", "return_date": "2024-03-10", "status": "Returned"},
+{"borrow_id": 1015, "book_id": 102, "member_id": 506, "borrow_date": "2024-03-05", "return_date": null, "status": "Borrowed"}
+]

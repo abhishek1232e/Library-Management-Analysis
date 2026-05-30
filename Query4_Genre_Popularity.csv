@@ -1,0 +1,6 @@
+_id,total_borrows,genre,book_count,avg_borrows_per_book
+Fantasy,4,Fantasy,3,1.3333333333333333
+Romance,4,Romance,3,1.3333333333333333
+Mythology,3,Mythology,2,1.5
+Philosophical,2,Philosophical,1,2
+Fiction,2,Fiction,1,2

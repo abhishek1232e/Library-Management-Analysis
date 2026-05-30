@@ -1,0 +1,7 @@
+_id,borrow_date,status,book_title,member_name,membership_type
+6a158a01d41877a241b663e3,2024-02-07,Borrowed,2 States,Rajesh Kumar,Premium
+6a158a01d41877a241b663e5,2024-02-12,Borrowed,A Game of Thrones,Vikram Reddy,Premium
+6a158a01d41877a241b663e8,2024-02-20,Borrowed,Can Love Happen Twice?,Amit Sharma,Premium
+6a158a01d41877a241b663ea,2024-02-25,Borrowed,I Too Had a Love Story,Neha Gupta,Regular
+6a158a01d41877a241b663ec,2024-03-01,Borrowed,Harry Potter and the Philosopher's Stone,Rajesh Kumar,Premium
+6a158a01d41877a241b663ee,2024-03-05,Borrowed,2 States,Anjali Verma,Regular
